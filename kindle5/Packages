@@ -739,18 +739,18 @@ Size: 48586
 SHA256sum: dbfed09d9f8da70788316e5f0fabe9df68fb91c3ad9317d849c63bd191e86854
 
 Package: ktrmnl
-Version: 0.1.0-r5
+Version: 0.1.0-r7
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
 Depends: eboard (>= 0.1.2-r10), ereader-hal (>= 0.5.1-r12), k2 (>= 0.2.0-r34), python-certifi, python-charset-normalizer, python-idna, python-requests, python-urllib3, qt5-ereader-platform (>= 0.1.0-r38), qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
 License: Proprietary
-Installed-Size: 20541440
+Installed-Size: 20551680
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r5_kindle5.ipk
-Size: 15918955
-SHA256sum: e7c8efa36a7287345c2ab9f879e2ad3d8d701c4a1ba537282d9c26a460c411d1
+Filename: ktrmnl_0.1.0-r7_kindle5.ipk
+Size: 15920139
+SHA256sum: 73453fff7d8330e0059f93ba42a9d42fb9a4279c70c27ea785327040ad9f7a8f
 
 Package: less
 Version: 692-r4
