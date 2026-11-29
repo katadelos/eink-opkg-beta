@@ -1281,18 +1281,18 @@ Size: 78530
 SHA256sum: 5078e8f96ddfb5ac68ebea856dc384c8afcaab3b413cb0d5d2c104f583242212
 
 Package: micropython
-Version: 1.22.2-r4
+Version: 1.22.2-r5
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
-Depends: libffi
+Depends: fbink, libffi, pcre2
 License: MIT, BSD-1-Clause, BSD-3-Clause, Zlib
-Installed-Size: 1996800
+Installed-Size: 2938880
 Description: micropython
-Filename: micropython_1.22.2-r4_kindle5.ipk
-Size: 633281
-SHA256sum: 7da9fd65847cbec2b7af8cfddcda09149b56264a5bf9b14abdcd57d6643a76ad
+Filename: micropython_1.22.2-r5_kindle5.ipk
+Size: 1018550
+SHA256sum: 24d966924afe416b2ff9198ac2783ce7b07476630a1340eda0b456953cd135c8
 
 Package: mobicover
 Version: 20110-r4

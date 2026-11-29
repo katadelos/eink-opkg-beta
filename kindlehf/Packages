@@ -1351,18 +1351,18 @@ Size: 78303
 SHA256sum: 39a0f26443467ec21bd4bbed6751c17c0f2efbc271663defd811be637a7d8f1c
 
 Package: micropython
-Version: 1.22.2-r4
+Version: 1.22.2-r5
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
-Depends: libffi
+Depends: fbink, libffi, pcre2
 License: MIT, BSD-1-Clause, BSD-3-Clause, Zlib
-Installed-Size: 1996800
+Installed-Size: 2938880
 Description: micropython
-Filename: micropython_1.22.2-r4_kindlehf.ipk
-Size: 631848
-SHA256sum: 49cb5b2453785d535c671a6a3265ce7fd0ef93e614dd96c9b431d39c66906225
+Filename: micropython_1.22.2-r5_kindlehf.ipk
+Size: 1017704
+SHA256sum: 75d02adff1c1d3f89c5f575e19de169c13860c48ea19010fa5b7eac22da86e21
 
 Package: mobicover
 Version: 20110-r5
