@@ -272,7 +272,7 @@ Size: 1166408
 SHA256sum: 32d488b48479d4729a94405a20b82496ad6f189449dbd6514277aa95a38d4106
 
 Package: ereader-hal
-Version: 0.5.1-r12
+Version: 0.5.1-r13
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -281,9 +281,9 @@ Depends: python3 (>= 3.14)
 License: MIT
 Installed-Size: 368640
 Description: Kindle and Kobo hardware controls with Python bindings
-Filename: ereader-hal_0.5.1-r12_kindlehf.ipk
-Size: 150783
-SHA256sum: 7a9da153962047639e2918c24744809e3280070917b0c6e122459b92211cf3e2
+Filename: ereader-hal_0.5.1-r13_kindlehf.ipk
+Size: 151062
+SHA256sum: a2f452d7674aa394bf26a5a2c8cd54565a0ef61e040f6463b936fff206d2bb4d
 
 Package: evemu
 Version: 2.7.0-r7

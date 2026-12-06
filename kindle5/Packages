@@ -258,7 +258,7 @@ Size: 1162548
 SHA256sum: 2603f5383d9cb0ace11203a5058e3bb88f3c69444a532b741ae1e1ce277585ac
 
 Package: ereader-hal
-Version: 0.5.1-r12
+Version: 0.5.1-r13
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
@@ -267,9 +267,9 @@ Depends: python3 (>= 3.14)
 License: MIT
 Installed-Size: 368640
 Description: Kindle and Kobo hardware controls with Python bindings
-Filename: ereader-hal_0.5.1-r12_kindle5.ipk
-Size: 151346
-SHA256sum: 7571781b2c43a412c0e23a8c632aed768332bda5fcd8d00822c8aad4b2260bed
+Filename: ereader-hal_0.5.1-r13_kindle5.ipk
+Size: 151328
+SHA256sum: 3a3c51b17b2e7b81116def6e9ef7aa6c597c0da09f581b98642e92381139f693
 
 Package: evemu
 Version: 2.7.0-r7
