@@ -795,18 +795,19 @@ Size: 48569
 SHA256sum: cfa1a446bb836ddefde01c1607d5af660259387176ad42a3f12d7bde1bcf6930
 
 Package: ktrmnl
-Version: 0.1.0-r14
+Version: 0.1.0-r15
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
 Depends: dejavu, eboard (>= 0.1.2-r12), ereader-hal (>= 0.5.1-r17), python-certifi, python-charset-normalizer, python-idna, python-pyqt5 (>= 5.15.6-r5), python-requests, python-urllib3, qt5-reader-session (>= 0.1.0-r2), qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
+Recommends: k2
 License: Proprietary
 Installed-Size: 20541440
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r14_kindlepw2.ipk
-Size: 15922329
-SHA256sum: 517f516b0f8c867981e3fab771beba040ab68f085b8029dc4c93e66e8ae0dd11
+Filename: ktrmnl_0.1.0-r15_kindlepw2.ipk
+Size: 15922339
+SHA256sum: 37c75a755eebce3f4d069103f9c6c38e2dc9c7bc07fe6684c78943ee7279de1e
 
 Package: kuala
 Version: f00b4dbfd88d12d6d638010214fb8c847d59267e-r5
