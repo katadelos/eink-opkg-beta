@@ -244,7 +244,7 @@ Size: 99592
 SHA256sum: 691b4d1bff64aecfd01585865fbb43d3d84a23018bb7a1ffc31117aabb5605a7
 
 Package: eboard
-Version: 0.1.2-r11
+Version: 0.1.2-r12
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
@@ -253,9 +253,9 @@ Depends: python-pyqt5, python3, qt5-xcb, qt5declarative, xlib-libxdamage
 License: MIT
 Installed-Size: 81920
 Description: Shared Qt Quick keyboard and e-paper feedback
-Filename: eboard_0.1.2-r11_kindlepw2.ipk
-Size: 16965
-SHA256sum: 65aeb671f0564d49ad49ce6be90373622a68199b1842c005123feed2910d1584
+Filename: eboard_0.1.2-r12_kindlepw2.ipk
+Size: 17344
+SHA256sum: 6d151a9590167ecebc341c3a517c4f01d3a27db8a2115fe795c437bdf0876415
 
 Package: elfutils
 Version: 0.194-r4
@@ -272,7 +272,7 @@ Size: 1166078
 SHA256sum: f4fd8afae89801acf6d9f23d7d6541fa56e62a4215030cd149d1951a33ec4336
 
 Package: ereader-hal
-Version: 0.5.1-r13
+Version: 0.5.1-r17
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
@@ -281,9 +281,9 @@ Depends: python3 (>= 3.14)
 License: MIT
 Installed-Size: 368640
 Description: Kindle and Kobo hardware controls with Python bindings
-Filename: ereader-hal_0.5.1-r13_kindlepw2.ipk
-Size: 151277
-SHA256sum: b10e3002fe26ef16ecb7834d72228bf340555eaade496e9cb9880b78011481b0
+Filename: ereader-hal_0.5.1-r17_kindlepw2.ipk
+Size: 151897
+SHA256sum: c1a423bc05f68533b0e0366b069c7ec33dd0e749be77fa4711068395d6ca044a
 
 Package: evemu
 Version: 2.7.0-r7
@@ -795,18 +795,18 @@ Size: 48569
 SHA256sum: cfa1a446bb836ddefde01c1607d5af660259387176ad42a3f12d7bde1bcf6930
 
 Package: ktrmnl
-Version: 0.1.0-r7
+Version: 0.1.0-r14
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
-Depends: eboard (>= 0.1.2-r10), ereader-hal (>= 0.5.1-r12), k2 (>= 0.2.0-r34), python-certifi, python-charset-normalizer, python-idna, python-requests, python-urllib3, qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
+Depends: dejavu, eboard (>= 0.1.2-r12), ereader-hal (>= 0.5.1-r17), python-certifi, python-charset-normalizer, python-idna, python-pyqt5 (>= 5.15.6-r5), python-requests, python-urllib3, qt5-reader-session (>= 0.1.0-r2), qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
 License: Proprietary
-Installed-Size: 20551680
+Installed-Size: 20541440
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r7_kindlepw2.ipk
-Size: 15920125
-SHA256sum: 979a34a44e36a846ef79ad671d6bc0f9bbb4df2c5c289dfe0d8bbd38deb77fb0
+Filename: ktrmnl_0.1.0-r14_kindlepw2.ipk
+Size: 15922329
+SHA256sum: 517f516b0f8c867981e3fab771beba040ab68f085b8029dc4c93e66e8ae0dd11
 
 Package: kuala
 Version: f00b4dbfd88d12d6d638010214fb8c847d59267e-r5
@@ -3497,7 +3497,7 @@ Size: 8977147
 SHA256sum: 30bc189967ec4b27ae94558e4113c2b2d0ccde64406d1f29178d45880d1a81d9
 
 Package: qt5-ereader-platform
-Version: 0.1.0-r39
+Version: 0.1.0-r40
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
@@ -3506,9 +3506,9 @@ Depends: fbink, qt5base
 License: GPL-3.0
 Installed-Size: 327680
 Description: qt5-ereader-platform
-Filename: qt5-ereader-platform_0.1.0-r39_kindlepw2.ipk
-Size: 114140
-SHA256sum: 13e5afb4de10a28dc5b7c2157a7250ca3009ff7830122d2a10995c89784073fd
+Filename: qt5-ereader-platform_0.1.0-r40_kindlepw2.ipk
+Size: 114216
+SHA256sum: a92a247c649a229ad3f92f16f75e2c701266e45af90e8fb84354a40a16a8b36d
 
 Package: qt5-gtk
 Version: 5.15.14-r1
@@ -3524,8 +3524,22 @@ Filename: qt5-gtk_5.15.14-r1_kindlepw2.ipk
 Size: 40054
 SHA256sum: 66ee80a4d1e96e99e04056850696ba95664024b31765fe5821959dceb0bc15d3
 
+Package: qt5-reader-session
+Version: 0.1.0-r2
+Architecture: kindlepw2
+Maintainer: Kindle package maintainers
+Section: utils
+Priority: optional
+Depends: ereader-hal (>= 0.5.1-r15), qt5-ereader-platform (>= 0.1.0-r40), qt5-xcb (>= 5.15.14-r2), qt5base
+License: Proprietary
+Installed-Size: 102400
+Description: Qt display ownership and sleep coordination for stock e-readers
+Filename: qt5-reader-session_0.1.0-r2_kindlepw2.ipk
+Size: 30668
+SHA256sum: 49dc8bfd18ca1b82c06fa99b97c382e2540041b08220bed5f9f1bec3b5eb059e
+
 Package: qt5-xcb
-Version: 5.15.14-r1
+Version: 5.15.14-r2
 Architecture: kindlepw2
 Maintainer: Kindle package maintainers
 Section: utils
@@ -3534,9 +3548,9 @@ Depends: libxcb, libxkbcommon, qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611
 License: GPL-2.0+ or LGPL-3.0, GPL-3.0 with exception(tools), GFDL-1.3 (docs)
 Installed-Size: 890880
 Description: Optional Qt X11 platform and compose input plugins
-Filename: qt5-xcb_5.15.14-r1_kindlepw2.ipk
-Size: 279480
-SHA256sum: f3174bb304a877b06e0118e0dd1fa2e0eff874808c072ddd1cb6763f20af0d9b
+Filename: qt5-xcb_5.15.14-r2_kindlepw2.ipk
+Size: 280258
+SHA256sum: 58dcdb82e43885d85b92217cf83dfd5ed7b6a9197dcdc820d87c535b3449a510
 
 Package: qt5base
 Version: 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15

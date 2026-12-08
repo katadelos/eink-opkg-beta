@@ -244,7 +244,7 @@ Size: 99383
 SHA256sum: 72da4a39b48717617aa260aa7fa7b6889e9d5d35065aac99f48a3d4cea8733f8
 
 Package: eboard
-Version: 0.1.2-r11
+Version: 0.1.2-r12
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -253,9 +253,9 @@ Depends: python-pyqt5, python3, qt5-xcb, qt5declarative, xlib-libxdamage
 License: MIT
 Installed-Size: 81920
 Description: Shared Qt Quick keyboard and e-paper feedback
-Filename: eboard_0.1.2-r11_kindlehf.ipk
-Size: 16963
-SHA256sum: e4f1c4306ef6d1cf0f5123f206e2c61badc9fa41aaafbaa34c02e2041a3298ab
+Filename: eboard_0.1.2-r12_kindlehf.ipk
+Size: 17341
+SHA256sum: f5192fb90ab6231b5a335ed13a18e33fa1b14c3a17b702cfc5bfc76985cf629a
 
 Package: elfutils
 Version: 0.194-r4
@@ -272,7 +272,7 @@ Size: 1166408
 SHA256sum: 32d488b48479d4729a94405a20b82496ad6f189449dbd6514277aa95a38d4106
 
 Package: ereader-hal
-Version: 0.5.1-r13
+Version: 0.5.1-r17
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -281,9 +281,9 @@ Depends: python3 (>= 3.14)
 License: MIT
 Installed-Size: 368640
 Description: Kindle and Kobo hardware controls with Python bindings
-Filename: ereader-hal_0.5.1-r13_kindlehf.ipk
-Size: 151062
-SHA256sum: a2f452d7674aa394bf26a5a2c8cd54565a0ef61e040f6463b936fff206d2bb4d
+Filename: ereader-hal_0.5.1-r17_kindlehf.ipk
+Size: 151596
+SHA256sum: 20a38e9a557fe91014714fa1ff6534c1ceda30a3e304ab91fe5401926447d3e8
 
 Package: evemu
 Version: 2.7.0-r7
@@ -795,18 +795,18 @@ Size: 48569
 SHA256sum: 0921bd3529147bcce6e958369363093bec2dfaca2ec40d53af135f6a3cb56e51
 
 Package: ktrmnl
-Version: 0.1.0-r7
+Version: 0.1.0-r14
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
-Depends: eboard (>= 0.1.2-r10), ereader-hal (>= 0.5.1-r12), k2 (>= 0.2.0-r34), python-certifi, python-charset-normalizer, python-idna, python-requests, python-urllib3, qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
+Depends: dejavu, eboard (>= 0.1.2-r12), ereader-hal (>= 0.5.1-r17), python-certifi, python-charset-normalizer, python-idna, python-pyqt5, python-requests, python-urllib3, qt5-reader-session (>= 0.1.0-r2), qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15)
 License: Proprietary
-Installed-Size: 20551680
+Installed-Size: 20541440
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r7_kindlehf.ipk
-Size: 15920126
-SHA256sum: 28f66d0f56f6db51f604ed6d7b46f6fa64d9add6b754dee3ad2f135b03b5b49b
+Filename: ktrmnl_0.1.0-r14_kindlehf.ipk
+Size: 15922315
+SHA256sum: 1ed0bd978b6709f8b956d1244c79685c13d4e337a2443fb141272a22c2241f9c
 
 Package: kuala
 Version: f00b4dbfd88d12d6d638010214fb8c847d59267e-r5
@@ -3497,7 +3497,7 @@ Size: 8994677
 SHA256sum: bb8b4d2616fa763af672460c7389fa0cecbf7161d8adfd8fa738ae170d3f1f39
 
 Package: qt5-ereader-platform
-Version: 0.1.0-r39
+Version: 0.1.0-r40
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -3506,9 +3506,9 @@ Depends: fbink, qt5base
 License: GPL-3.0
 Installed-Size: 327680
 Description: qt5-ereader-platform
-Filename: qt5-ereader-platform_0.1.0-r39_kindlehf.ipk
-Size: 114101
-SHA256sum: fa4a1a7846fe674105acc14af0bd1e6083f29f75aa5ac452c78da131ec5062fc
+Filename: qt5-ereader-platform_0.1.0-r40_kindlehf.ipk
+Size: 114053
+SHA256sum: 030ea64c356aa3d2616bfdd834d88ad76aa00b5a9862b3bda0807f1ffe19fbc6
 
 Package: qt5-gtk
 Version: 5.15.14-r1
@@ -3524,8 +3524,22 @@ Filename: qt5-gtk_5.15.14-r1_kindlehf.ipk
 Size: 39750
 SHA256sum: d4355a70a5ab291d55146a3bd4a2d65bf36c0fba65b7d18d5804043c14a04888
 
+Package: qt5-reader-session
+Version: 0.1.0-r2
+Architecture: kindlehf
+Maintainer: Kindle package maintainers
+Section: utils
+Priority: optional
+Depends: ereader-hal (>= 0.5.1-r15), qt5-ereader-platform (>= 0.1.0-r40), qt5-xcb (>= 5.15.14-r2), qt5base
+License: Proprietary
+Installed-Size: 102400
+Description: Qt display ownership and sleep coordination for stock e-readers
+Filename: qt5-reader-session_0.1.0-r2_kindlehf.ipk
+Size: 30673
+SHA256sum: 8a6f6cc81b30f36acc80a99e23d059f7f28e5a078d3ea3e0158e7357c1d4c28e
+
 Package: qt5-xcb
-Version: 5.15.14-r1
+Version: 5.15.14-r2
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -3534,9 +3548,9 @@ Depends: libxcb, libxkbcommon, qt5base (>= 2b9835f5c9bcfe3105b60a8dd33c1db7d8611
 License: GPL-2.0+ or LGPL-3.0, GPL-3.0 with exception(tools), GFDL-1.3 (docs)
 Installed-Size: 890880
 Description: Optional Qt X11 platform and compose input plugins
-Filename: qt5-xcb_5.15.14-r1_kindlehf.ipk
-Size: 278705
-SHA256sum: 25c46a29186e488aba84f21b7212e935daa543d09694616f57ee73530ceed8f9
+Filename: qt5-xcb_5.15.14-r2_kindlehf.ipk
+Size: 279372
+SHA256sum: 13f80508f4f9c61fc52353c0fc429fe99dc49984347c1109b679f5c189c43b09
 
 Package: qt5base
 Version: 2b9835f5c9bcfe3105b60a8dd33c1db7d8611378-r15
