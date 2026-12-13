@@ -697,18 +697,18 @@ Size: 189700
 SHA256sum: 196f50dab4dbb4c990dea53016d30d3493dcca3ce4dffdb2ad8d17872c638ed3
 
 Package: k2
-Version: 0.2.0-r36
+Version: 0.2.0-r38
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
 Depends: ca-certificates, dejavu, eboard (>= 0.2.0-r1), ereader-hal (>= 0.5.1-r17), libarchive, libxcb, opkg (>= 0.7.0-r15), qt5-xcb (>= 5.15.14-r2), qt5base, qt5declarative, qt5quickcontrols2, qt5svg, toolchain-libatomic, toolchain-libstdcpp
 License: MIT
-Installed-Size: 5160960
+Installed-Size: 5181440
 Description: k2 package and system manager
-Filename: k2_0.2.0-r36_kindlehf.ipk
-Size: 2215980
-SHA256sum: 41e8a40bf0876d1e3a78b290f2955e0fefc00607654f6f594a4e28dcc776ab68
+Filename: k2_0.2.0-r38_kindlehf.ipk
+Size: 2219536
+SHA256sum: 2979b1d8e40bb66888dcd084fef3a6430c9ecf47f22aff6b4395fc862d8c1db7
 
 Package: kindle-epub
 Version: 0.1.0+git.r12.b65b096-r2

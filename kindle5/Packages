@@ -669,18 +669,18 @@ Size: 190492
 SHA256sum: a42183f75baef4e1f0c52a9baa98eba4b6b803c50e05874f14ac03761b11e13d
 
 Package: k2
-Version: 0.2.0-r36
+Version: 0.2.0-r38
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
 Depends: ca-certificates, dejavu, eboard (>= 0.2.0-r1), ereader-hal (>= 0.5.1-r17), libarchive, opkg (>= 0.7.0-r15), qt5-reader-session (>= 0.1.0-r3), qt5base, qt5declarative, qt5quickcontrols2, qt5svg, toolchain-libatomic, toolchain-libstdcpp
 License: MIT
-Installed-Size: 3082240
+Installed-Size: 3092480
 Description: k2 package and system manager
-Filename: k2_0.2.0-r36_kindle5.ipk
-Size: 1672551
-SHA256sum: cecd384a4602622e51183547f3c0b107c8fa5d33b82ad5d381265d083a785e73
+Filename: k2_0.2.0-r38_kindle5.ipk
+Size: 1676491
+SHA256sum: 9c6099ff13faee2194ec2ce965f087172c257307a852f1a6e54932da9af6b59f
 
 Package: kindle-epub
 Version: 0.1.0+git.r12.b65b096-r2
