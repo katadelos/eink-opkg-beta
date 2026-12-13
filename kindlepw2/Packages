@@ -121,6 +121,20 @@ Filename: cairo_1.16.0-r5_kindlepw2.ipk
 Size: 515545
 SHA256sum: 3837a747f4ed89b0b1b555126cbaa23f182c7cc7ce16913f1211ebf182317ece
 
+Package: chordbook
+Version: 0.1.0-r8
+Architecture: kindlepw2
+Maintainer: Kindle package maintainers
+Section: utils
+Priority: optional
+Depends: dejavu, ereader-hal (>= 0.5.1-r17), qt5-xcb (>= 5.15.14-r2), qt5base, toolchain-libstdcpp
+License: Proprietary
+Installed-Size: 1157120
+Description: Guitar and piano reference with notation, diagrams and tablature
+Filename: chordbook_0.1.0-r8_kindlepw2.ipk
+Size: 531494
+SHA256sum: 92bfa86ba7ad3be7e6abe6447d7846770574baea3d16f24eaf98ba2dc7f5753c
+
 Package: cjson
 Version: 1.7.19-r4
 Architecture: kindlepw2
