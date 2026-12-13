@@ -122,7 +122,7 @@ Size: 511594
 SHA256sum: 57aa18656d23f37a9cda3d8ab147f5ca70b6f66f6940c1815c1465f43c755b3d
 
 Package: chordbook
-Version: 0.1.0-r8
+Version: 0.1.0-r9
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -131,9 +131,9 @@ Depends: dejavu, ereader-hal (>= 0.5.1-r17), qt5-xcb (>= 5.15.14-r2), qt5base, t
 License: Proprietary
 Installed-Size: 1157120
 Description: Guitar and piano reference with notation, diagrams and tablature
-Filename: chordbook_0.1.0-r8_kindlehf.ipk
-Size: 529139
-SHA256sum: 22e829455722bd31ae525e222ba1c6d978407d8bf0071527c8620c567b9d8f30
+Filename: chordbook_0.1.0-r9_kindlehf.ipk
+Size: 529122
+SHA256sum: 807962494c6387544ecbf51ea4b4b847e8ce189b1d438444a235ce0cbcb981d1
 
 Package: cjson
 Version: 1.7.19-r4
@@ -697,7 +697,7 @@ Size: 189700
 SHA256sum: 196f50dab4dbb4c990dea53016d30d3493dcca3ce4dffdb2ad8d17872c638ed3
 
 Package: k2
-Version: 0.2.0-r35
+Version: 0.2.0-r36
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -706,9 +706,9 @@ Depends: ca-certificates, dejavu, eboard (>= 0.2.0-r1), ereader-hal (>= 0.5.1-r1
 License: MIT
 Installed-Size: 5160960
 Description: k2 package and system manager
-Filename: k2_0.2.0-r35_kindlehf.ipk
-Size: 2215871
-SHA256sum: 2e3b04743643f0bbb1a33b4245b69bfabec39e36a31f603ecdae2bcddd1fb7fc
+Filename: k2_0.2.0-r36_kindlehf.ipk
+Size: 2215980
+SHA256sum: 41e8a40bf0876d1e3a78b290f2955e0fefc00607654f6f594a4e28dcc776ab68
 
 Package: kindle-epub
 Version: 0.1.0+git.r12.b65b096-r2
@@ -753,18 +753,18 @@ Size: 112641
 SHA256sum: dde8f5e850c41638c9ade260b237d894961c65b611a86793c244b2a8e2753059
 
 Package: kppmods
-Version: 2.0.0+git.r32.172e9a9-r1
+Version: 2.0.0+git.r35.d14913f-r1
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
 Priority: optional
 Depends: toolchain-libstdcpp
 License: Proprietary, BSL-1.0, MIT, AGPL-3.0
-Installed-Size: 2529280
+Installed-Size: 2539520
 Description: KPP Mods runtime and bundled Kindle extensions
-Filename: kppmods_2.0.0+git.r32.172e9a9-r1_kindlehf.ipk
-Size: 1078428
-SHA256sum: 86e2c758eb66d2b60218da07659d15170bcc55d2ca3de4afe36a174ee3f037e1
+Filename: kppmods_2.0.0+git.r35.d14913f-r1_kindlehf.ipk
+Size: 1080583
+SHA256sum: c9d7b3dc3f5ce029cf060c67efc3a5401d66201d8c503f764486e2698f9eae0d
 
 Package: kppmods-koreader
 Version: 0.1.0-r6
@@ -809,7 +809,7 @@ Size: 48349
 SHA256sum: c5e852af7e57f317350997f3ef36d1e28702876cfae7e963f0f6b7db09bfb957
 
 Package: ktrmnl
-Version: 0.1.0-r16
+Version: 0.1.0-r17
 Architecture: kindlehf
 Maintainer: Kindle package maintainers
 Section: utils
@@ -819,9 +819,9 @@ Recommends: k2
 License: Proprietary
 Installed-Size: 20981760
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r16_kindlehf.ipk
-Size: 16016787
-SHA256sum: d413b74cc0d0610708bc6ab9e9499b7f2e7a51ed9a037902032140a427b97485
+Filename: ktrmnl_0.1.0-r17_kindlehf.ipk
+Size: 16016772
+SHA256sum: c9c15a74559720689b6e9cd9b5b2ea02ad6454f53dfa2fb91af7b90e84c8ddea
 
 Package: kuala
 Version: f00b4dbfd88d12d6d638010214fb8c847d59267e-r5

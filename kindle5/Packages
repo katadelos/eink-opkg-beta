@@ -669,7 +669,7 @@ Size: 190492
 SHA256sum: a42183f75baef4e1f0c52a9baa98eba4b6b803c50e05874f14ac03761b11e13d
 
 Package: k2
-Version: 0.2.0-r35
+Version: 0.2.0-r36
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
@@ -678,9 +678,9 @@ Depends: ca-certificates, dejavu, eboard (>= 0.2.0-r1), ereader-hal (>= 0.5.1-r1
 License: MIT
 Installed-Size: 3082240
 Description: k2 package and system manager
-Filename: k2_0.2.0-r35_kindle5.ipk
-Size: 1672468
-SHA256sum: 8d06ea527d7cced893c6b8d2b989ccbba2c8ad9903e181e6852f447c576c7a71
+Filename: k2_0.2.0-r36_kindle5.ipk
+Size: 1672551
+SHA256sum: cecd384a4602622e51183547f3c0b107c8fa5d33b82ad5d381265d083a785e73
 
 Package: kindle-epub
 Version: 0.1.0+git.r12.b65b096-r2
@@ -739,7 +739,7 @@ Size: 48364
 SHA256sum: 68fcfc0be451fd230eb1e34c9a67a5d5637f3ae4da409e31a436a0a20351779d
 
 Package: ktrmnl
-Version: 0.1.0-r16
+Version: 0.1.0-r17
 Architecture: kindle5
 Maintainer: Kindle package maintainers
 Section: utils
@@ -749,9 +749,9 @@ Recommends: k2
 License: Proprietary
 Installed-Size: 20981760
 Description: TRMNL and image display for stock e-reader firmware
-Filename: ktrmnl_0.1.0-r16_kindle5.ipk
-Size: 16017116
-SHA256sum: 18b0b34c0caf830623adc5d8ff98eee9e3957f2acbf7cb4618bba8252e1e6d56
+Filename: ktrmnl_0.1.0-r17_kindle5.ipk
+Size: 16016697
+SHA256sum: 2ffc77273c3ed2a1d999d3ac8c89b31956aeb363359718d5e9290681407f07ea
 
 Package: less
 Version: 692-r4
